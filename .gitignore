@@ -1,0 +1,19 @@
+# Local environment files
+.env
+.env.*
+!.env.example
+
+# Local tooling and agent caches
+.DS_Store
+.idea/
+.vscode/
+__pycache__/
+*.pyc
+.cache/
+tmp/
+.codex-log/
+CLAUDE.local.md
+
+# Build artifacts (added when implementation starts)
+/bin/
+/dist/
